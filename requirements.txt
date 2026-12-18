@@ -166,7 +166,7 @@ uvloop==0.22.1
 watchfiles==1.1.1
 wcwidth==0.6.0
 websockets==16.0
-Werkzeug==3.1.6
+Werkzeug==3.1.9
 wirerope==1.0.0
 wrapt==2.1.2
 zipp==3.23.0
