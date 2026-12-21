@@ -126,7 +126,7 @@ python-slugify==8.0.4
 pytz==2026.1.post1
 PyYAML==6.0.3
 referencing==0.37.0
-requests==2.32.5
+requests==2.33.0
 rich==14.3.3
 rich-argparse==1.7.2
 rich-toolkit==0.19.7
